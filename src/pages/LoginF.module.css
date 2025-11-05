@@ -1,0 +1,62 @@
+body{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.cabecalho {
+  background-color: black;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border-block: border-box;
+  width: 100%;
+}
+
+.cabecalho a{
+  padding: 10px 20px;
+  border: solid white 2px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: white;
+  background-color: gray;
+  
+}
+
+.containerL {
+  display: flex;
+  border: solid red 2px;
+  flex-grow:1;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px
+}
+
+.caixaGot {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.caixaL{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: solid red 2px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1{
+  border: solid red 1px;
+  width: 80px;
+  align-items: center;
+}

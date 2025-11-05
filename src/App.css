@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #bfe2fd;
+}
+
+header {
+  background-color: #15217a;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border: solid #00002e 4px;
+  border-block: border-box;
+
+}
+
+.botoesContainer {
+  display: flex;
+  gap: 8px;
+}
+
+.botoesContainer a{
+    background-color: #ffffff;
+    color: #00011f;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: 2px solid black;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.text1 {
+  display: flex;
+  text-align: left;
+  width: 500px;
+  margin: 10px 10px 10px 30px;
+  margin: 100px 10px 00px 60px;
+  flex-direction: column;
+}
+
+.imagem1{
+  width: 600px;
+  height: 500px;
+  border: solid black 2px;
+  margin: 0px 0px 0px 200px;
+  border-radius: 10px;
+}
+
+.container{
+  display: flex;
+}
+
+.logo {
+  border-block: border-box;
+  width: 70px;
+  height: 70px;
+  border-radius: 1px;
+}
+
+.caixaLogo {
+  border-block: border-box;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.caixaLogo p{
+  font-size: 40px;
+  font-family: Stencil;
+  background-clip: text;
+  color: #000000;
+}
+
+h2 {
+  padding: 0px 0px 0px 200px;
+}
+
+Link {
+    background-color: #222;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: 2px solid transparent;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.caixaImg{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;  
+  margin: 60px 0px 60px 0px;
+}
