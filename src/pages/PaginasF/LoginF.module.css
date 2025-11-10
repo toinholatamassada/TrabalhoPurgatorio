@@ -1,0 +1,72 @@
+body{
+  margin: 0; 
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  background: linear-gradient(90deg, #387eff, #67675f);
+}
+
+.cabecalho {
+  background-color: #100404; 
+  height: 70px; 
+  display: flex;
+  align-items: center;
+  padding: 10px 30px; 
+  width: 100%; 
+  position: fixed; 
+  top: 0; 
+  left: 0; 
+}
+
+.cabecalho a{
+  padding: 10px 20px;
+  border: solid #070303 2px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #120202;
+  background-color: gray;
+  font-size: 15px
+  
+}
+
+.containerL {
+  display: flex;
+  justify-content: center;  
+ 
+}
+
+.caixaGot {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    max-width: 1000px; 
+    background-color: #f5efef;
+    padding: 100px;
+    border-radius: 30px;
+    text-align: center;
+    margin: 0 auto; 
+}
+
+.caixaL{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  
+ 
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+h1{
+  color: #010204;
+  margin-bottom: 50px;
+  width: 80px;
+  align-items: center;
+}
